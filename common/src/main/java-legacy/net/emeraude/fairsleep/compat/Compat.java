@@ -27,4 +27,9 @@ public final class Compat {
     public static boolean canTarget(ServerLevel level, Mob mob, LivingEntity target) {
         return TargetingConditions.forCombat().ignoreLineOfSight().test(mob, target);
     }
+
+    /** Operator-level gate for Commands.requires() (1.21.1: a plain predicate is fine). */
+    public static java.util.function.Predicate<CommandSourceStack> requiresLevel(int level) {
+        return source -> source.hasPermission(level);
+    }
 }

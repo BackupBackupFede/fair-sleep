@@ -104,8 +104,8 @@ release GitHub, quand on pousse le tag `v0.1.0`. Il lui faut, dans le dépôt Gi
 | Nom | Type | Qui |
 |---|---|---|
 | `MODRINTH_ID` | Variable | posée (`6sYB95vR`) |
-| `CURSE_ID` | Variable | posée (`1782063`) |
+| `CURSEFORGE_ID` | Variable | posée (`1782063`) |
 | `MODRINTH_TOKEN` | Secret | posé |
-| `CURSE_TOKEN` | Secret | posé |
+| `CURSEFORGE_TOKEN` | Secret | posé |
 
 Une plateforme sans son secret est simplement sautée.

@@ -1,5 +1,6 @@
 package net.emeraude.fairsleep;
 
+import net.emeraude.fairsleep.compat.CommandTree;
 import com.mojang.authlib.GameProfile;
 import net.emeraude.fairsleep.compat.Click;
 import net.emeraude.fairsleep.compat.ClickRelayMenu;
@@ -106,7 +107,7 @@ public final class FairSleepSelfTest {
         Config original = FairSleep.config();
         try {
             night(server, level);
-            check(failures, "commands", server.getCommands().getDispatcher().getRoot().getChild(FairSleep.MOD_ID) != null
+            check(failures, "commands", CommandTree.has(server, FairSleep.MOD_ID)
                 ? null : "/fairsleep is not registered");
             check(failures, "settings menu", settingsMenu(server, level));
             check(failures, "monsters at the bed", monstersAtTheBed(server, level, SCENES[0]));
