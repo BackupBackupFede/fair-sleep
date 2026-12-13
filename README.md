@@ -5,7 +5,7 @@
 *"You may not rest now; there are monsters nearby."* Not any more. Click the bed at night and you
 sleep, whatever is lurking in the cave under your floor or behind your wall.
 
-Nothing to install on the client. Fabric and NeoForge, Minecraft 1.21.1, 26.2 and 26.3.
+Nothing to install on the client. Fabric and NeoForge, Minecraft 1.21.1, 26.2, 26.3 and 26.4.
 No dependencies.
 
 ## The rule

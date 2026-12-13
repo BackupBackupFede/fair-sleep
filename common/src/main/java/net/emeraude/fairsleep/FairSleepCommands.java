@@ -20,7 +20,7 @@ public final class FairSleepCommands {
         // The Commands constructor runs more than once (startup validation, /reload).
         if (dispatcher.getRoot().getChild(FairSleep.MOD_ID) != null) return;
         dispatcher.register(Commands.literal(FairSleep.MOD_ID)
-            .requires(source -> Compat.hasPermission(source, OPERATOR))
+            .requires(Compat.requiresLevel(OPERATOR))
             .then(Commands.literal("settings").executes(FairSleepCommands::settings))
             .then(Commands.literal("reload").executes(FairSleepCommands::reload)));
     }
