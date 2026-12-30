@@ -1,5 +1,7 @@
 # Fair Sleep — sleep even with monsters nearby
 
+[Download the latest release](https://github.com/BackupBackupFede/fair-sleep/releases/latest) · [All projects](https://github.com/BackupBackupFede)
+
 **Monsters nearby no longer stop you from sleeping.**
 
 *"You may not rest now; there are monsters nearby."* Not any more. Click the bed at night and you
@@ -80,3 +82,7 @@ ticks, until the switch goes off again. The jump to nightfall is covered by JUni
 ## License
 
 MIT
+
+---
+
+See also: [fair-loot](https://github.com/BackupBackupFede/fair-loot) · [fair-death](https://github.com/BackupBackupFede/fair-death)
